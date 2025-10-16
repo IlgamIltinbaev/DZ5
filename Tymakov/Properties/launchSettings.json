@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Tymakov": {
+      "commandName": "Project",
+      "commandLineArgs": "Example_1.txt"
+    }
+  }
+}
